@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/survey",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/defence-te",
+      "destination": "/index.html"
+    }
+  ]
+}
